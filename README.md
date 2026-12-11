@@ -14,7 +14,7 @@ Paper Proof Agent 是一套供 AI 助手读取的 Markdown 工作流。你可以
 
 **1 · 获取工作流**
 
-打开[工作流压缩包](downloads/paper-proof-agent.7z)，在 GitHub 文件页点击 **Download raw file** 下载。用 7-Zip 或支持加密 7z 的解压工具打开，输入作者提供的密码。若需密码，可通过本仓库的 Issues 联系作者，再通过私信或邮件接收。
+打开[工作流压缩包](downloads/paper-proof-agent.7z)，在 GitHub 文件页点击 **Download raw file** 下载。用 7-Zip 或支持加密 7z 的解压工具打开，输入作者提供的密码。如需解压密码，请发邮件至 [luomy0112@163.com](mailto:luomy0112@163.com)，并在邮件中注明来意及预计用途。
 
 **2 · 打开解压后的项目**
 
@@ -57,7 +57,11 @@ examples/离散线性系统事件触发示例/输入.md。
 
 **[打开演示 PDF →](paper/manuscript.pdf)**
 
+## 使用责任
+
+本项目未集成 Lean 定理证明器。使用者须独立复核推导、引文和数值结果，并对投稿、发表及部署决定负责。使用前请阅读[完整责任说明](DISCLAIMER.md)。
+
 ## 作者与署名
 
-**Mingyang Luo · 山东大学数学学院**  
+**luo**  
 公开分享本项目材料时，请保留作者、原仓库地址和许可信息。项目文档、工作流和模板采用 [CC BY 4.0](LICENSE) 许可。

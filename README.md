@@ -1,24 +1,24 @@
-<h1 align="center">Control Theory AI Derivation and Writing Agent</h1>
+<h1 align="center">Paper Proof Agent</h1>
 <p align="center"><strong>面向控制理论研究的 AI 论文推导与自查工具</strong></p>
 <p align="center">
   <a href="#快速开始">使用指南</a> ·
-  <a href="downloads/control-theory-ai-derivation-and-writing-agent.7z">获取工作流</a> ·
+  <a href="downloads/paper-proof-agent.7z">获取工作流</a> ·
   <a href="paper/manuscript.pdf">查看演示 PDF ↗</a>
 </p>
 
 ---
 
-Control Theory AI Derivation and Writing Agent 是一套供 AI 助手读取的 Markdown 工作流。你可以交给它一段写到一半的证明，让它沿用原稿符号补全中间公式；也可以交给它一条已经写好的定理，让它逐项核对假设、维数和结论。项目附有网络化控制建模清单、写作模板和可直接运行的示例任务。
+Paper Proof Agent 是一套供 AI 助手读取的 Markdown 工作流。你可以交给它一段写到一半的证明，让它沿用原稿符号补全中间公式；也可以交给它一条已经写好的定理，让它逐项核对假设、维数和结论。项目附有网络化控制建模清单、写作模板和可直接运行的示例任务。
 
 ## 快速开始
 
 **1 · 获取工作流**
 
-打开[工作流压缩包](downloads/control-theory-ai-derivation-and-writing-agent.7z)，在 GitHub 文件页点击 **Download raw file** 下载。用 7-Zip 或支持加密 7z 的解压工具打开，输入作者提供的密码。如需解压密码，请发邮件至 [luomy0112@163.com](mailto:luomy0112@163.com)，并在邮件中注明来意及预计用途。
+打开[工作流压缩包](downloads/paper-proof-agent.7z)，在 GitHub 文件页点击 **Download raw file** 下载。用 7-Zip 或支持加密 7z 的解压工具打开，输入作者提供的密码。如需解压密码，请发邮件至 [luomy0112@163.com](mailto:luomy0112@163.com)，并在邮件中注明来意及预计用途。
 
 **2 · 打开解压后的项目**
 
-在支持读取本地文件的 AI 助手中，打开解压得到的 `control-theory-ai-derivation-and-writing-agent` 文件夹。选对目录后，应能直接看到 `AGENTS.md`、`SKILL.md` 和 `examples/`。阅读规则和运行文字示例只需要文件访问权限；需要生成 PDF 时，再准备与稿件匹配的 LaTeX 环境。
+在支持读取本地文件的 AI 助手中，打开解压得到的 `paper-proof-agent` 文件夹。选对目录后，应能直接看到 `AGENTS.md`、`SKILL.md` 和 `examples/`。阅读规则和运行文字示例只需要文件访问权限；需要生成 PDF 时，再准备与稿件匹配的 LaTeX 环境。
 
 **3 · 复制下面这段话，运行第一个示例**
 

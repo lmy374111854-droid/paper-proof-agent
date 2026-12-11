@@ -1,4 +1,4 @@
-# 参与 Paper Proof Agent
+# 参与 Control Theory AI Derivation and Writing Toolkit
 
 项目只维护一个正式版本：本仓库 main 分支中的工作流压缩包。维护者为 **luo（@lmy374111854-droid）**。
 
